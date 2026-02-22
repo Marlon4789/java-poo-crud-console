@@ -50,9 +50,3 @@ It was created to practice and demonstrate **Object-Oriented Programming (OOP)**
 ### Purpose
 
 This project is part of my learning path to strengthen my Java fundamentals and prepare for backend development using frameworks like Spring Boot.
-
-👨‍💻 Author
-
-Marlon Cuartas
-
-Java | Backend | OOP
